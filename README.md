@@ -1,10 +1,10 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:5425A8,100:00D9FF&height=200&section=header&text=KO%20NANDYSH&fontSize=55&fontColor=ffffff" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:5425A8,100:00D9FF&height=200&section=header&text=%20NANDEESH&fontSize=55&fontColor=ffffff" />
 
 </div>
 
-# 👋 Hi, I'm KO NANDYSH
+# 👋 Hi, I'm NANDEESH
 
 Frontend Developer | UI Designer | Tech Enthusiast
 
