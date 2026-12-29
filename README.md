@@ -117,7 +117,7 @@ Student skill-sharing platform concept.
 
 <div align="center">
 
-<a href="[https://github.com/ak-nandysh-25](https://github.com/ak-nandysh-25)"> \<img src="[https://img.shields.io/badge/GitHub-KO%20NANDYSH-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-KO%20NANDYSH-181717?style=for-the-badge\&logo=github)" alt="GitHub"/> \</a>
+<a href="[https://github.com/ak-nandysh-25](https://github.com/ak-nandysh-25)"> <img src="[https://img.shields.io/badge/GitHub-KO%20NANDYSH-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-KO%20NANDYSH-181717?style=for-the-badge\&logo=github)" alt="GitHub"/> \</a>
 
 </div>
 
