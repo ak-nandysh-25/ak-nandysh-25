@@ -58,7 +58,7 @@ I'm a first-year B.Tech Information Technology student interested in software de
 
 <h2 align="center">🚀 MY PROJECTS</h2>
 
-<table>
+<table align="center">
 <tr>
 <td width="50%" valign="top">
 
