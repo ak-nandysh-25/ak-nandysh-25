@@ -1,193 +1,134 @@
- \<!-- =====================================================
-&#x20;    KO NANDYSH - GITHUB PROFILE README
-&#x20;    GitHub Username: ak-nandysh-25
-\====================================================== -->
+ <div align="center">
 
-\<div align="center">
+<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:5425A8,100:00D9FF&height=220&section=header&text=KO%20NANDYSH&fontSize=55&fontColor=FFFFFF&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:09090F,50:5425A8,100:00D9FF\&height=220\&section=header\&text=KO%20NANDYSH\&fontSize=55\&fontColor=FFFFFF\&animation=fadeIn)" />
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:5425A8,100:00D9FF&height=220&section=header&text=KO%20NANDYSH&fontSize=55&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=DEVELOPER%20%7C%20DESIGNER%20%7C%20CREATOR&descAlignY=60&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:09090F,50:5425A8,100:00D9FF\&height=220\&section=header\&text=KO%20NANDYSH\&fontSize=55\&fontColor=FFFFFF\&fontAlignY=38\&animation=fadeIn\&desc=DEVELOPER%20%7C%20DESIGNER%20%7C%20CREATOR\&descAlignY=60\&descSize=16)" />
+<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Hello+I+am+KO+NANDYSH;Frontend+Developer;UI+UX+Designer;Tech+Enthusiast;Building+Ideas+Into+Reality](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=21\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Hello+I+am+KO+NANDYSH;Frontend+Developer;UI+UX+Designer;Tech+Enthusiast;Building+Ideas+Into+Reality)" alt="Typing animation" />
 
-\<br/>
+<br/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Hello%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=21\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Hello%2C+I)'m+KO+NANDYSH+%F0%9F%91%8B;Frontend+Developer+%F0%9F%92%BB;UI%2FUX+Designer+%F0%9F%8E%A8;Technology+Enthusiast+%F0%9F%9A%80;Building+Ideas+Into+Reality+%E2%9C%A8" alt="Typing SVG" />
+<img src="[https://komarev.com/ghpvc/?username=ak-nandysh-25&style=for-the-badge&color=8B5CF6](https://komarev.com/ghpvc/?username=ak-nandysh-25\&style=for-the-badge\&color=8B5CF6)" alt="Profile views"/>
 
-\<br/>\<br/>
-
-\<a href="[https://github.com/ak-nandysh-25](https://github.com/ak-nandysh-25)"> \<img src="[https://komarev.com/ghpvc/?username=ak-nandysh-25&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge](https://komarev.com/ghpvc/?username=ak-nandysh-25\&label=PROFILE%20VIEWS\&color=8B5CF6\&style=for-the-badge)" alt="Profile Views" /> \</a>
-
-\<a href="[https://github.com/ak-nandysh-25?tab=followers](https://github.com/ak-nandysh-25?tab=followers)"> \<img src="[https://img.shields.io/github/followers/ak-nandysh-25?label=Followers&style=for-the-badge&color=00D9FF](https://img.shields.io/github/followers/ak-nandysh-25?label=Followers\&style=for-the-badge\&color=00D9FF)" alt="GitHub Followers" /> \</a>
-
-\</div>
+</div>
 
 ---
 
-\<h2 align="center">👨‍💻 ABOUT ME\</h2>
+<h2 align="center">👨‍💻 ABOUT ME\</h2>
 
-\<img align="right" width="280" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" alt="Developer coding animation" />
+Hi! I'm **R. Nandeesh**, also known as **KO NANDYSH**.
 
-Hey! I'm **R. Nandeesh**, also known as **KO NANDYSH**.
+I'm a first-year B.Tech Information Technology student interested in software development, frontend engineering, UI/UX design and AI.
 
-I'm a first-year B.Tech Information Technology student passionate about software development, frontend engineering, UI/UX design, and emerging technologies.
-
-- 🎓 B.Tech Information Technology Student
-- 💻 Interested in Frontend Development
-- 🎨 Exploring UI/UX Design
+- 🎓 B.Tech Information Technology
+- 💻 Frontend Development
+- 🎨 UI/UX Design
 - 🌱 Learning Angular and Node.js
 - 🤖 Exploring Artificial Intelligence
 - 🚀 Building real-world applications
 - 📍 India
 
-\<br clear="right"/>
+---
+
+<h2 align="center">⚡ TECH STACK\</h2>
+
+<h3 align="center">Languages\</h3>
+<p align="center">
+<img src="[https://skillicons.dev/icons?i=c,cpp,python,js](https://skillicons.dev/icons?i=c,cpp,python,js)" alt="Languages"/>
+</p>
+
+<h3 align="center">Frontend\</h3>
+<p align="center">
+<img src="[https://skillicons.dev/icons?i=html,css,angular,react](https://skillicons.dev/icons?i=html,css,angular,react)" alt="Frontend"/>
+</p>
+
+<h3 align="center">Backend & Database\</h3>
+<p align="center">
+<img src="[https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb](https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb)" alt="Backend"/>
+</p>
+
+<h3 align="center">Tools\</h3>
+<p align="center">
+<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,docker,vercel](https://skillicons.dev/icons?i=git,github,vscode,figma,docker,vercel)" alt="Tools"/>
+</p>
 
 ---
 
-\<h2 align="center">⚡ TECHNOLOGIES & TOOLS\</h2>
+<h2 align="center">🚀 MY PROJECTS\</h2>
 
-\<h3 align="center">Programming Languages\</h3>
-
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=c,cpp,python,js&theme=dark](https://skillicons.dev/icons?i=c,cpp,python,js\&theme=dark)" />
-\</p>
-
-\<h3 align="center">Frontend Development\</h3>
-
-\<p align="center"> \<img src="[https://skillicons.dev/icons?i=html,css,js,angular,react&theme=dark](https://skillicons.dev/icons?i=html,css,js,angular,react\&theme=dark)" /> \</p>
-
-\<h3 align="center">Backend & Database\</h3>
-
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb&theme=dark](https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb\&theme=dark)" />
-\</p>
-
-\<h3 align="center">Tools & Platforms\</h3>
-
-\<p align="center"> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,docker,vercel&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,figma,docker,vercel\&theme=dark)" /> \</p>
-
----
-
-\<h2 align="center">🚀 FEATURED PROJECTS\</h2>
-
-\<table width="100%">
-\<tr>
-\<td width="50%" valign="top">
-
-\<h3>💧 STOCKERZ RO\</h3>
-
+<table>
+<tr>
+<td width="50%">
+<h3>💧 STOCKERZ RO\</h3>
 Smart RO shop management application.
-
-- Inventory management
-- Sales tracking
-- Service records
-- Business reports
-
-\</td>
-\<td width="50%" valign="top">
-
-\<h3>🌐 PERSONAL PORTFOLIO\</h3>
-
-My personal developer portfolio.
-
-- Modern UI
-- Creative animations
-- Responsive design
-- Personal branding
-
-\</td> \</tr>
-
-\<tr> \<td width="50%" valign="top">
-
-\<h3>🤖 MULTIMIND AI\</h3>
-
+</td>
+<td width="50%">
+<h3>🌐 Portfolio\</h3>
+Personal animated developer portfolio.
+</td>
+</tr>
+<tr>
+<td width="50%">
+<h3>🤖 Multimind AI\</h3>
 AI-powered chat interface concept.
-
-- AI interaction
-- Chat interface
-- Intelligent applications
-
-\</td>
-\<td width="50%" valign="top">
-
-\<h3>🎓 CAMPUS SKILL HUB\</h3>
-
+</td>
+<td width="50%">
+<h3>🎓 Campus Skill Hub\</h3>
 Student skill-sharing platform concept.
-
-- Skill discovery
-- College community
-- Student collaboration
-
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 ---
 
-\<h2 align="center">📊 GITHUB STATISTICS\</h2>
+<h2 align="center">📊 GITHUB STATISTICS\</h2>
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=ak-nandysh-25&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=8B5CF6&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=ak-nandysh-25\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00D9FF\&icon_color=8B5CF6\&text_color=FFFFFF)" alt="GitHub Stats" />
+<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=ak-nandysh-25&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=ak-nandysh-25\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub statistics"/>
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ak-nandysh-25&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=ak-nandysh-25\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00D9FF\&text_color=FFFFFF)" alt="Top Languages" />
+<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ak-nandysh-25&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ak-nandysh-25\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top languages"/>
 
-\<br/>\<br/>
+<br/>\<br/>
 
-\<img width="75%" src="[https://streak-stats.demolab.com?user=ak-nandysh-25&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=00D9FF&currStreakLabel=00D9FF](https://streak-stats.demolab.com?user=ak-nandysh-25\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=8B5CF6\&fire=00D9FF\&currStreakLabel=00D9FF)" alt="GitHub Streak" />
+<img width="75%" src="[https://streak-stats.demolab.com?user=ak-nandysh-25&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=ak-nandysh-25\&theme=tokyonight\&hide_border=true)" alt="GitHub streak"/>
 
-\</div>
-
----
-
-\<h2 align="center">📈 CONTRIBUTION ACTIVITY\</h2>
-
-\<div align="center">
-
-\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=ak-nandysh-25&bg_color=0D1117&color=00D9FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=ak-nandysh-25\&bg_color=0D1117\&color=00D9FF\&line=8B5CF6\&point=FFFFFF\&area=true\&hide_border=true)" alt="Contribution Activity Graph" />
-
-\</div>
+</div>
 
 ---
 
-\<h2 align="center">🎯 CURRENTLY LEARNING\</h2>
+<h2 align="center">📈 CONTRIBUTION GRAPH\</h2>
 
-\<div align="center">
+<div align="center">
+<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=ak-nandysh-25&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=ak-nandysh-25\&theme=tokyo-night\&hide_border=true)" alt="Contribution graph"/>
+</div>
 
-| Area          | Focus                        |
-| :------------ | :--------------------------- |
-| Frontend      | Angular, JavaScript          |
-| Backend       | Node.js, Express             |
-| Database      | PostgreSQL, MongoDB          |
-| Programming   | Python, C++, Problem Solving |
-| Design        | UI/UX, Figma                 |
-| Emerging Tech | Artificial Intelligence      |
+---
+<h2 align="center">🎯 CURRENTLY LEARNING\</h2>
 
-\</div>
+- Angular
+- JavaScript
+- Node.js
+- PostgreSQL
+- Python
+- Artificial Intelligence
 
 ---
 
-\<h2 align="center">🌐 CONNECT WITH ME\</h2>
+<h2 align="center">🌐 CONNECT WITH ME\</h2>
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/ak-nandysh-25](https://github.com/ak-nandysh-25)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
-\</a>
+<a href="[https://github.com/ak-nandysh-25](https://github.com/ak-nandysh-25)"> \<img src="[https://img.shields.io/badge/GitHub-KO%20NANDYSH-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-KO%20NANDYSH-181717?style=for-the-badge\&logo=github)" alt="GitHub"/> \</a>
 
-\<!-- Add your actual LinkedIn and portfolio URLs here when available -->
-
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
-\<h3>💜 BUILD. CREATE. INNOVATE.\</h3>
+### 💜 BUILD. CREATE. INNOVATE.
 
-\<i>"Code is not just about writing programs. It's about creating possibilities."\</i>
+*"Creating possibilities through technology."*
 
-\<br/>\<br/>
+<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:5425A8,100:00D9FF&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:09090F,50:5425A8,100:00D9FF\&height=120\&section=footer)" alt="Footer"/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:5425A8,100:00D9FF&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:09090F,50:5425A8,100:00D9FF\&height=120\&section=footer)" alt="Footer animation" />
-
-\</div>
-
-\<!-- END OF README -->
+</div>
