@@ -1,20 +1,12 @@
-\<!-- ========== ANIMATED HEADER ========== -->
+ <div align="center">
 
-\<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:5425A8,100:00D9FF&height=200&section=header&text=KO%20NANDYSH&fontSize=55&fontColor=ffffff" />
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:5425A8,100:00D9FF&height=200&section=header&text=KO%20NANDYSH&fontSize=55&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Developer%20%7C%20Designer%20%7C%20Creator&descAlignY=60&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0:09090F,50:5425A8,100:00D9FF\&height=200\&section=header\&text=KO%20NANDYSH\&fontSize=55\&fontColor=ffffff\&fontAlignY=38\&animation=fadeIn\&desc=Developer%20%7C%20Designer%20%7C%20Creator\&descAlignY=60\&descSize=17)" />
+</div>
 
-\<a href="[https://github.com/ak-nandysh-25](https://github.com/ak-nandysh-25)"> \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Hi%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=21\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Hi%2C+I)'m+KO+NANDYSH+%F0%9F%91%8B;Frontend+Developer+%F0%9F%92%BB;UI%2FUX+Designer+%F0%9F%8E%A8;Building+Ideas+Into+Reality+%F0%9F%9A%80;Always+Learning+Something+New+%E2%9C%A8" /> \</a>
+# 👋 Hi, I'm KO NANDYSH
 
-\<br/>
-
-\<a href="[https://github.com/ak-nandysh-25](https://github.com/ak-nandysh-25)">
-\<img src="[https://komarev.com/ghpvc/?username=ak-nandysh-25&label=PROFILE%20VIEWS&color=5425A8&style=for-the-badge](https://komarev.com/ghpvc/?username=ak-nandysh-25\&label=PROFILE%20VIEWS\&color=5425A8\&style=for-the-badge)" />
-\</a>
-
-\</div>
-
----
+Frontend Developer | UI Designer | Tech Enthusiast
 
 ## 👨‍💻 About Me
 
