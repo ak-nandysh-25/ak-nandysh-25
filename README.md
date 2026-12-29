@@ -1,142 +1,178 @@
- <div align="center">
+ \<!-- =====================================================
+&#x20;    KO NANDYSH - GITHUB PROFILE README
+&#x20;    GitHub Username: ak-nandysh-25
+\====================================================== -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:5425A8,100:00D9FF&height=200&section=header&text=%20NANDEESH&fontSize=55&fontColor=ffffff" />
+\<div align="center">
 
-</div>
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:5425A8,100:00D9FF&height=220&section=header&text=KO%20NANDYSH&fontSize=55&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=DEVELOPER%20%7C%20DESIGNER%20%7C%20CREATOR&descAlignY=60&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:09090F,50:5425A8,100:00D9FF\&height=220\&section=header\&text=KO%20NANDYSH\&fontSize=55\&fontColor=FFFFFF\&fontAlignY=38\&animation=fadeIn\&desc=DEVELOPER%20%7C%20DESIGNER%20%7C%20CREATOR\&descAlignY=60\&descSize=16)" />
 
-# 👋 Hi, I'm NANDEESH
+\<br/>
 
-Frontend Developer | UI Designer | Tech Enthusiast
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Hello%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=21\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Hello%2C+I)'m+KO+NANDYSH+%F0%9F%91%8B;Frontend+Developer+%F0%9F%92%BB;UI%2FUX+Designer+%F0%9F%8E%A8;Technology+Enthusiast+%F0%9F%9A%80;Building+Ideas+Into+Reality+%E2%9C%A8" alt="Typing SVG" />
 
-## 👨‍💻 About Me
+\<br/>\<br/>
+
+\<a href="[https://github.com/ak-nandysh-25](https://github.com/ak-nandysh-25)"> \<img src="[https://komarev.com/ghpvc/?username=ak-nandysh-25&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge](https://komarev.com/ghpvc/?username=ak-nandysh-25\&label=PROFILE%20VIEWS\&color=8B5CF6\&style=for-the-badge)" alt="Profile Views" /> \</a>
+
+\<a href="[https://github.com/ak-nandysh-25?tab=followers](https://github.com/ak-nandysh-25?tab=followers)"> \<img src="[https://img.shields.io/github/followers/ak-nandysh-25?label=Followers&style=for-the-badge&color=00D9FF](https://img.shields.io/github/followers/ak-nandysh-25?label=Followers\&style=for-the-badge\&color=00D9FF)" alt="GitHub Followers" /> \</a>
+
+\</div>
+
+---
+
+\<h2 align="center">👨‍💻 ABOUT ME\</h2>
+
+\<img align="right" width="280" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" alt="Developer coding animation" />
 
 Hey! I'm **R. Nandeesh**, also known as **KO NANDYSH**.
 
-I'm a first-year B.Tech Information Technology student interested in software development, frontend engineering, UI/UX design, and emerging technologies.
+I'm a first-year B.Tech Information Technology student passionate about software development, frontend engineering, UI/UX design, and emerging technologies.
 
-- 🎓 Pursuing B.Tech Information Technology.
-- 💻 Interested in building modern web applications.
-- 🎨 Exploring creative UI/UX experiences.
-- 🌱 Learning Angular, JavaScript and Node.js.
-- 🤖 Exploring AI-powered applications.
-- 🚀 Turning ideas into real-world projects.
-- 📍 India.
+- 🎓 B.Tech Information Technology Student
+- 💻 Interested in Frontend Development
+- 🎨 Exploring UI/UX Design
+- 🌱 Learning Angular and Node.js
+- 🤖 Exploring Artificial Intelligence
+- 🚀 Building real-world applications
+- 📍 India
 
-**My philosophy:** Learn continuously. Build creatively. Improve consistently.
-
----
-
-## ⚡ Tech Stack & Tools
-
-### Programming Languages
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=c,cpp,python,js](https://skillicons.dev/icons?i=c,cpp,python,js)" />
-\</p>
-
-### Frontend Development
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,js,angular,react](https://skillicons.dev/icons?i=html,css,js,angular,react)" />
-\</p>
-
-### Backend & Database
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb](https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb)" />
-\</p>
-
-### Tools & Platforms
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,docker,vercel](https://skillicons.dev/icons?i=git,github,vscode,figma,docker,vercel)" />
-\</p>
+\<br clear="right"/>
 
 ---
 
-## 🚀 Featured Projects
+\<h2 align="center">⚡ TECHNOLOGIES & TOOLS\</h2>
 
-### 01. STOCKERZ RO
+\<h3 align="center">Programming Languages\</h3>
+
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=c,cpp,python,js&theme=dark](https://skillicons.dev/icons?i=c,cpp,python,js\&theme=dark)" />
+\</p>
+
+\<h3 align="center">Frontend Development\</h3>
+
+\<p align="center"> \<img src="[https://skillicons.dev/icons?i=html,css,js,angular,react&theme=dark](https://skillicons.dev/icons?i=html,css,js,angular,react\&theme=dark)" /> \</p>
+
+\<h3 align="center">Backend & Database\</h3>
+
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb&theme=dark](https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb\&theme=dark)" />
+\</p>
+
+\<h3 align="center">Tools & Platforms\</h3>
+
+\<p align="center"> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,docker,vercel&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,figma,docker,vercel\&theme=dark)" /> \</p>
+
+---
+
+\<h2 align="center">🚀 FEATURED PROJECTS\</h2>
+
+\<table width="100%">
+\<tr>
+\<td width="50%" valign="top">
+
+\<h3>💧 STOCKERZ RO\</h3>
 
 Smart RO shop management application.
 
-- Stock management
+- Inventory management
 - Sales tracking
-- Service management
-- Business reporting
+- Service records
+- Business reports
 
-### 02. Personal Portfolio
+\</td>
+\<td width="50%" valign="top">
+
+\<h3>🌐 PERSONAL PORTFOLIO\</h3>
 
 My personal developer portfolio.
 
-- Modern UI design
+- Modern UI
 - Creative animations
-- Responsive interface
-- Developer identity
+- Responsive design
+- Personal branding
 
-### 03. Multimind AI
+\</td> \</tr>
+
+\<tr> \<td width="50%" valign="top">
+
+\<h3>🤖 MULTIMIND AI\</h3>
 
 AI-powered chat interface concept.
 
 - AI interaction
-- Modern chat interface
-- Exploring intelligent applications
+- Chat interface
+- Intelligent applications
 
-### 04. Campus Skill Hub
+\</td>
+\<td width="50%" valign="top">
 
-A student skill-sharing platform concept.
+\<h3>🎓 CAMPUS SKILL HUB\</h3>
 
-- Student skill discovery
+Student skill-sharing platform concept.
+
+- Skill discovery
 - College community
-- Skill-sharing opportunities
+- Student collaboration
+
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## 📊 GitHub Statistics
+\<h2 align="center">📊 GITHUB STATISTICS\</h2>
 
 \<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=ak-nandysh-25&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=8B5CF6&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=ak-nandysh-25\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00D9FF\&icon_color=8B5CF6\&text_color=FFFFFF)" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=ak-nandysh-25&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=8B5CF6&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=ak-nandysh-25\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00D9FF\&icon_color=8B5CF6\&text_color=FFFFFF)" alt="GitHub Stats" />
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ak-nandysh-25&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=ak-nandysh-25\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00D9FF\&text_color=FFFFFF)" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ak-nandysh-25&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=ak-nandysh-25\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00D9FF\&text_color=FFFFFF)" alt="Top Languages" />
 
 \<br/>\<br/>
 
-\<img width="75%" src="[https://streak-stats.demolab.com?user=ak-nandysh-25&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=00D9FF&currStreakLabel=00D9FF](https://streak-stats.demolab.com?user=ak-nandysh-25\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=8B5CF6\&fire=00D9FF\&currStreakLabel=00D9FF)" />
+\<img width="75%" src="[https://streak-stats.demolab.com?user=ak-nandysh-25&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=00D9FF&currStreakLabel=00D9FF](https://streak-stats.demolab.com?user=ak-nandysh-25\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=8B5CF6\&fire=00D9FF\&currStreakLabel=00D9FF)" alt="GitHub Streak" />
 
 \</div>
 
 ---
 
-## 📈 Contribution Activity
+\<h2 align="center">📈 CONTRIBUTION ACTIVITY\</h2>
 
 \<div align="center">
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=ak-nandysh-25&bg_color=0D1117&color=00D9FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=ak-nandysh-25\&bg_color=0D1117\&color=00D9FF\&line=8B5CF6\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" />
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=ak-nandysh-25&bg_color=0D1117&color=00D9FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=ak-nandysh-25\&bg_color=0D1117\&color=00D9FF\&line=8B5CF6\&point=FFFFFF\&area=true\&hide_border=true)" alt="Contribution Activity Graph" />
 
 \</div>
 
 ---
 
-## 🎯 Currently Working On
+\<h2 align="center">🎯 CURRENTLY LEARNING\</h2>
 
-- Improving frontend development skills.
-- Learning Angular and backend development.
-- Building practical software projects.
-- Exploring AI integration.
-- Improving problem-solving and programming skills.
+\<div align="center">
+
+| Area          | Focus                        |
+| :------------ | :--------------------------- |
+| Frontend      | Angular, JavaScript          |
+| Backend       | Node.js, Express             |
+| Database      | PostgreSQL, MongoDB          |
+| Programming   | Python, C++, Problem Solving |
+| Design        | UI/UX, Figma                 |
+| Emerging Tech | Artificial Intelligence      |
+
+\</div>
 
 ---
 
-## 🌐 Connect With Me
+\<h2 align="center">🌐 CONNECT WITH ME\</h2>
 
 \<div align="center">
 
 \<a href="[https://github.com/ak-nandysh-25](https://github.com/ak-nandysh-25)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
 \</a>
 
-\<!-- Add your LinkedIn and portfolio links here when ready -->
+\<!-- Add your actual LinkedIn and portfolio URLs here when available -->
 
 \</div>
 
@@ -144,11 +180,14 @@ A student skill-sharing platform concept.
 
 \<div align="center">
 
-### 💜 BUILD. CREATE. INNOVATE.
+\<h3>💜 BUILD. CREATE. INNOVATE.\</h3>
 
-**"Code is not just about writing programs. It's about creating possibilities."**
+\<i>"Code is not just about writing programs. It's about creating possibilities."\</i>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:5425A8,100:00D9FF&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:09090F,50:5425A8,100:00D9FF\&height=120\&section=footer)" />
+\<br/>\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:5425A8,100:00D9FF&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:09090F,50:5425A8,100:00D9FF\&height=120\&section=footer)" alt="Footer animation" />
 
 \</div>
 
+\<!-- END OF README -->
